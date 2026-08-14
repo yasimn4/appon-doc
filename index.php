@@ -1,13 +1,16 @@
 <?php
-include 'header.php';
+require __DIR__ . '/includes/config.php';
 
-$page = $_GET['page'] ?? 'intro';
-$allowed_pages = ['intro', 'create-form', 'theme-builder', 'user-management', 'keywords', 'automations', 'ticketing', 'lms-webhooks', 'commerce-webhooks', 'module-webhooks'];
+$page = doc_current_page();
+$pageFile = $DOC_PAGES[$page]['file'];
+$notFound = isset($_GET['page']) && !isset($DOC_PAGES[$_GET['page']]);
 
-if (in_array($page, $allowed_pages)) {
-    include $page . '.php';
+require __DIR__ . '/includes/header.php';
+
+if ($notFound) {
+    echo '<section><h2>صفحه مورد نظر یافت نشد.</h2><p>از فهرست کناری یک بخش را انتخاب کنید.</p></section>';
 } else {
-    echo "<h2>صفحه مورد نظر یافت نشد.</h2>";
+    require __DIR__ . '/' . $pageFile;
 }
 
-include 'footer.php';
+require __DIR__ . '/includes/footer.php';

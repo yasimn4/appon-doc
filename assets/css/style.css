@@ -1,0 +1,441 @@
+@font-face {
+    font-family: 'IRANSansX';
+    src: url('../../assets/fonts/Woff2/IRANSansXFaNum-Thin.woff2') format('woff2'),
+         url('../fonts/Woff/IRANSansXFaNum-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IRANSansX';
+    src: url('../../assets/fonts/Woff2/IRANSansXFaNum-UltraLight.woff2') format('woff2'),
+         url('../fonts/Woff/IRANSansXFaNum-UltraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IRANSansX';
+    src: url('../../assets/fonts/Woff2/IRANSansXFaNum-Light.woff2') format('woff2'),
+         url('../fonts/Woff/IRANSansXFaNum-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IRANSansX';
+    src: url('../../assets/fonts/Woff2/IRANSansXFaNum-Regular.woff2') format('woff2'),
+         url('../fonts/Woff/IRANSansXFaNum-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IRANSansX';
+    src: url('../../assets/fonts/Woff2/IRANSansXFaNum-Medium.woff2') format('woff2'),
+         url('../fonts/Woff/IRANSansXFaNum-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IRANSansX';
+    src: url('../../assets/fonts/Woff2/IRANSansXFaNum-DemiBold.woff2') format('woff2'),
+         url('../fonts/Woff/IRANSansXFaNum-DemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IRANSansX';
+    src: url('../../assets/fonts/Woff2/IRANSansXFaNum-Bold.woff2') format('woff2'),
+         url('../fonts/Woff/IRANSansXFaNum-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IRANSansX';
+    src: url('../../assets/fonts/Woff2/IRANSansXFaNum-ExtraBold.woff2') format('woff2'),
+         url('../fonts/Woff/IRANSansXFaNum-ExtraBold.woff') format('woff');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IRANSansX';
+    src: url('../../assets/fonts/Woff2/IRANSansXFaNum-Black.woff2') format('woff2'),
+         url('../fonts/Woff/IRANSansXFaNum-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --primary: #3949ab;
+    --primary-dark: #283593;
+    --primary-soft: #e8eaf6;
+    --accent: #ec407a;
+    --bg: #f3f5fb;
+    --surface: #ffffff;
+    --text: #1f2430;
+    --muted: #5b6270;
+    --border: #e4e7f1;
+    --shadow: 0 10px 30px rgba(40, 53, 147, 0.08);
+    --header-h: 64px;
+    --sidebar-w: 280px;
+    --radius: 14px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'IRANSansX', Tahoma, Arial, sans-serif;
+    direction: rtl;
+    background: radial-gradient(circle at top right, #e8eaf6 0, var(--bg) 42%);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+a {
+    color: var(--primary);
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    height: var(--header-h);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 16px;
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary) 55%, #5c6bc0);
+    color: #fff;
+    box-shadow: 0 4px 18px rgba(40, 53, 147, 0.25);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.brand-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 42px;
+    height: 32px;
+    padding: 0 8px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.18);
+    font-weight: 800;
+}
+
+.brand-text {
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.nav-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    border: 0;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.14);
+    padding: 10px 9px;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    height: 2px;
+    margin: 5px 0;
+    background: #fff;
+    border-radius: 2px;
+}
+
+.nav-backdrop {
+    display: none;
+}
+
+.layout {
+    display: flex;
+    align-items: flex-start;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 20px 16px 48px;
+    gap: 20px;
+}
+
+.sidebar {
+    position: sticky;
+    top: calc(var(--header-h) + 16px);
+    width: var(--sidebar-w);
+    flex: 0 0 var(--sidebar-w);
+    max-height: calc(100vh - var(--header-h) - 32px);
+    overflow: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 10px;
+}
+
+.nav-label {
+    margin: 0 10px 10px;
+    font-size: 0.78rem;
+    color: var(--muted);
+    font-weight: 700;
+}
+
+.nav-list,
+.submenu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link,
+.nav-toggle-group {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 11px 12px;
+    border: 0;
+    background: transparent;
+    color: var(--text);
+    text-decoration: none;
+    font: inherit;
+    font-weight: 600;
+    text-align: right;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.nav-link:hover,
+.nav-toggle-group:hover {
+    background: var(--primary-soft);
+    color: var(--primary-dark);
+}
+
+.nav-link.is-active {
+    background: var(--primary);
+    color: #fff;
+}
+
+.chevron {
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+.has-children.is-open > .nav-toggle-group .chevron {
+    transform: rotate(180deg);
+}
+
+.submenu {
+    display: none;
+    padding: 4px 0 8px 0;
+}
+
+.has-children.is-open > .submenu {
+    display: block;
+}
+
+.submenu a {
+    display: block;
+    padding: 9px 14px 9px 12px;
+    margin: 2px 8px 2px 18px;
+    color: var(--muted);
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    border-right: 3px solid transparent;
+}
+
+.submenu a:hover {
+    background: #f7f8fd;
+    color: var(--primary);
+}
+
+.submenu a.is-active {
+    background: var(--primary-soft);
+    color: var(--primary-dark);
+    border-right-color: var(--accent);
+    font-weight: 700;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 28px 28px 48px;
+}
+
+.page-kicker {
+    margin: 0 0 8px;
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+h2 {
+    margin: 0 0 16px;
+    color: var(--primary-dark);
+    font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+    line-height: 1.4;
+}
+
+h3 {
+    margin: 28px 0 10px;
+    color: #303f9f;
+}
+
+h4 {
+    margin: 22px 0 8px;
+    color: #455a64;
+}
+
+p,
+li {
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+ul, ol {
+    padding-right: 22px;
+}
+
+pre {
+    background: #1f2430;
+    color: #d7dce8;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-family: Consolas, 'Courier New', monospace;
+    direction: ltr;
+    text-align: left;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+code {
+    background: #f4f6fb;
+    color: var(--accent);
+    padding: 1px 6px;
+    border-radius: 6px;
+    font-family: Consolas, 'Courier New', monospace;
+    direction: ltr;
+    display: inline-block;
+    word-break: break-word;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: var(--border);
+    margin: 36px 0;
+}
+
+.menu-list h4 {
+    background: var(--primary-soft);
+    padding: 10px 14px;
+    border-radius: 8px;
+    color: var(--primary-dark);
+}
+
+@media (max-width: 900px) {
+    .nav-toggle {
+        display: inline-block;
+    }
+
+    .layout {
+        display: block;
+        padding: 12px 12px 32px;
+    }
+
+    .nav-backdrop {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(20, 24, 40, 0.45);
+        z-index: 45;
+    }
+
+    .nav-backdrop[hidden] {
+        display: none;
+    }
+
+    .sidebar {
+        position: fixed;
+        top: var(--header-h);
+        right: 0;
+        bottom: 0;
+        width: min(86vw, 320px);
+        max-height: none;
+        margin: 0;
+        border-radius: 0;
+        border: 0;
+        transform: translateX(110%);
+        transition: transform 0.25s ease;
+        z-index: 50;
+    }
+
+    body.nav-open .sidebar {
+        transform: translateX(0);
+    }
+
+    body.nav-open {
+        overflow: hidden;
+    }
+
+    .content {
+        padding: 20px 16px 36px;
+        border-radius: 12px;
+    }
+
+    .nav-link,
+    .nav-toggle-group,
+    .submenu a {
+        min-height: 44px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand-text {
+        font-size: 0.95rem;
+    }
+
+    h2 {
+        font-size: 1.28rem;
+    }
+
+    pre {
+        font-size: 12px;
+        padding: 12px;
+    }
+}
