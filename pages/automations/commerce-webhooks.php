@@ -37,4 +37,10 @@
   },
   "occurredAt": "2026-08-13T10:00:00.000Z"
 }</pre>
+  <p>
+    خودِ ساخت طرح و دیدن فروش در پنل، جدا از این وب‌هوک است. راهنما:
+    <a href="<?php echo doc_url('commerce-guide'); ?>">پرداخت و اشتراک</a>
+    و
+    <a href="<?php echo doc_url('commerce-reports'); ?>">گزارش مالی</a>.
+  </p>
 </section>

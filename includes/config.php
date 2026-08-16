@@ -51,6 +51,21 @@ $DOC_PAGES = [
         'title' => 'راهنمای فروشگاه',
         'group' => 'store',
     ],
+    'commerce-guide' => [
+        'file'  => 'pages/commerce/guide.php',
+        'title' => 'پرداخت، اشتراک و خرید محتوا',
+        'group' => 'commerce',
+    ],
+    'commerce-plans' => [
+        'file'  => 'pages/commerce/plans.php',
+        'title' => 'طرح طلایی و نقره‌ای',
+        'group' => 'commerce',
+    ],
+    'commerce-reports' => [
+        'file'  => 'pages/commerce/reports.php',
+        'title' => 'گزارش مالی اشتراک',
+        'group' => 'commerce',
+    ],
     'ticketing' => [
         'file'  => 'pages/ticketing/guide.php',
         'title' => 'پشتیبانی و تیکتینگ',
@@ -105,9 +120,14 @@ $DOC_NAV = [
         'children' => ['lms-guide', 'lms-webhooks'],
     ],
     [
-        'id'    => 'store',
-        'label' => 'فروشگاه',
-        'page'  => 'store-guide',
+        'id'       => 'store',
+        'label'    => 'فروشگاه',
+        'children' => ['store-guide'],
+    ],
+    [
+        'id'       => 'commerce',
+        'label'    => 'پرداخت و اشتراک',
+        'children' => ['commerce-guide', 'commerce-plans', 'commerce-reports'],
     ],
     [
         'id'    => 'ticketing',

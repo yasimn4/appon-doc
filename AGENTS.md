@@ -19,7 +19,8 @@ appon-doc/
     ├── tiles/
     ├── forms/                # FormMaker guide + keywords + API/condition notes
     ├── lms/
-    ├── store/
+    ├── store/                # فروشگاه کالایی
+    ├── commerce/             # پرداخت، طرح طلایی/نقره‌ای، گزارش مالی اشتراک
     ├── ticketing/
     ├── users/
     ├── settings/
