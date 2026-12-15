@@ -26,14 +26,64 @@ $DOC_PAGES = [
         'title' => 'مدیریت محتوا (تایل‌ها)',
         'group' => 'tiles',
     ],
+    'tiles-ref' => [
+        'file'  => 'pages/tiles/ref-parameters.php',
+        'title' => 'پارامترهای پویا (ref_)',
+        'group' => 'tiles',
+    ],
     'create-form' => [
         'file'  => 'pages/forms/guide.php',
-        'title' => 'راهنمای ساخت فرم',
+        'title' => 'شروع کار با فرم‌ساز',
+        'group' => 'forms',
+    ],
+    'form-settings' => [
+        'file'  => 'pages/forms/settings.php',
+        'title' => 'تنظیمات کل فرم',
+        'group' => 'forms',
+    ],
+    'form-fields' => [
+        'file'  => 'pages/forms/fields.php',
+        'title' => 'انواع فیلد',
+        'group' => 'forms',
+    ],
+    'form-rules' => [
+        'file'  => 'pages/forms/rules.php',
+        'title' => 'اعتبارسنجی، شرط و فرمول',
+        'group' => 'forms',
+    ],
+    'form-structure' => [
+        'file'  => 'pages/forms/structure.php',
+        'title' => 'چندصفحه‌ای و تکرارشونده',
+        'group' => 'forms',
+    ],
+    'form-specialty' => [
+        'file'  => 'pages/forms/specialty.php',
+        'title' => 'موقعیت، نقشه، صدا و امضا',
+        'group' => 'forms',
+    ],
+    'form-publish' => [
+        'file'  => 'pages/forms/publish.php',
+        'title' => 'نمایش در اپ و پاسخ‌ها',
+        'group' => 'forms',
+    ],
+    'form-events' => [
+        'file'  => 'pages/forms/events.php',
+        'title' => 'رویدادها و فرآیندساز',
+        'group' => 'forms',
+    ],
+    'form-examples' => [
+        'file'  => 'pages/forms/examples.php',
+        'title' => 'نمونه‌های آماده فرم',
+        'group' => 'forms',
+    ],
+    'form-api' => [
+        'file'  => 'pages/forms/api.php',
+        'title' => 'API فرم (برنامه‌نویس)',
         'group' => 'forms',
     ],
     'keywords' => [
         'file'  => 'pages/forms/keywords.php',
-        'title' => 'کلمات کلیدی',
+        'title' => 'کلمات کلیدی آدرس',
         'group' => 'forms',
     ],
     'lms-guide' => [
@@ -46,10 +96,70 @@ $DOC_PAGES = [
         'title' => 'وب‌هوک آموزش',
         'group' => 'lms',
     ],
+    'challenges-guide' => [
+        'file'  => 'pages/challenges/guide.php',
+        'title' => 'شروع کار با چالش',
+        'group' => 'challenges',
+    ],
+    'challenges-commitments' => [
+        'file'  => 'pages/challenges/commitments.php',
+        'title' => 'تعهد و محاسبه پیشرفت',
+        'group' => 'challenges',
+    ],
+    'challenges-examples' => [
+        'file'  => 'pages/challenges/examples.php',
+        'title' => 'مثال‌های آماده چالش',
+        'group' => 'challenges',
+    ],
+    'challenges-management' => [
+        'file'  => 'pages/challenges/management.php',
+        'title' => 'انتشار و مدیریت چالش',
+        'group' => 'challenges',
+    ],
     'store-guide' => [
         'file'  => 'pages/store/guide.php',
         'title' => 'راهنمای فروشگاه',
         'group' => 'store',
+    ],
+    'store-stock' => [
+        'file'  => 'pages/store/stock.php',
+        'title' => 'موجودی انبار',
+        'group' => 'store',
+    ],
+    'store-checkout' => [
+        'file'  => 'pages/store/checkout.php',
+        'title' => 'سبد و پرداخت',
+        'group' => 'store',
+    ],
+    'store-shipping' => [
+        'file'  => 'pages/store/shipping.php',
+        'title' => 'ارسال و سفارش',
+        'group' => 'store',
+    ],
+    'store-vendors' => [
+        'file'  => 'pages/store/vendors.php',
+        'title' => 'فروشندگان',
+        'group' => 'store',
+    ],
+    'store-returns' => [
+        'file'  => 'pages/store/returns.php',
+        'title' => 'مرجوعی و بازپرداخت',
+        'group' => 'store',
+    ],
+    'store-reviews' => [
+        'file'  => 'pages/store/reviews.php',
+        'title' => 'نظر و جستجوی کالا',
+        'group' => 'store',
+    ],
+    'store-notifications' => [
+        'file'  => 'pages/store/notifications.php',
+        'title' => 'اعلان سفارش',
+        'group' => 'store',
+    ],
+    'store-webhooks' => [
+        'file'  => 'pages/automations/store-webhooks.php',
+        'title' => 'وب‌هوک فروشگاه',
+        'group' => 'automations',
     ],
     'commerce-guide' => [
         'file'  => 'pages/commerce/guide.php',
@@ -74,6 +184,11 @@ $DOC_PAGES = [
     'users' => [
         'file'  => 'pages/users/guide.php',
         'title' => 'کاربران و دسترسی‌ها',
+        'group' => 'users',
+    ],
+    'profile-api' => [
+        'file'  => 'pages/users/profile-api.php',
+        'title' => 'API پروفایل کاربران',
         'group' => 'users',
     ],
     'settings' => [
@@ -105,14 +220,26 @@ $DOC_NAV = [
         'children' => ['intro', 'menumaker'],
     ],
     [
-        'id'    => 'tiles',
-        'label' => 'مدیریت محتوا (تایل‌ها)',
-        'page'  => 'tiles',
+        'id'       => 'tiles',
+        'label'    => 'مدیریت محتوا (تایل‌ها)',
+        'children' => ['tiles', 'tiles-ref'],
     ],
     [
         'id'       => 'forms',
         'label'    => 'فرم‌ساز',
-        'children' => ['create-form', 'keywords'],
+        'children' => [
+            'create-form',
+            'form-settings',
+            'form-fields',
+            'form-rules',
+            'form-structure',
+            'form-specialty',
+            'form-publish',
+            'form-events',
+            'form-examples',
+            'form-api',
+            'keywords',
+        ],
     ],
     [
         'id'       => 'lms',
@@ -120,9 +247,14 @@ $DOC_NAV = [
         'children' => ['lms-guide', 'lms-webhooks'],
     ],
     [
+        'id'       => 'challenges',
+        'label'    => 'مدیریت چالش‌ها',
+        'children' => ['challenges-guide', 'challenges-commitments', 'challenges-examples', 'challenges-management'],
+    ],
+    [
         'id'       => 'store',
         'label'    => 'فروشگاه',
-        'children' => ['store-guide'],
+        'children' => ['store-guide', 'store-stock', 'store-checkout', 'store-shipping', 'store-vendors', 'store-returns', 'store-reviews', 'store-notifications'],
     ],
     [
         'id'       => 'commerce',
@@ -135,9 +267,9 @@ $DOC_NAV = [
         'page'  => 'ticketing',
     ],
     [
-        'id'    => 'users',
-        'label' => 'کاربران و دسترسی‌ها',
-        'page'  => 'users',
+        'id'       => 'users',
+        'label'    => 'کاربران و دسترسی‌ها',
+        'children' => ['users', 'profile-api'],
     ],
     [
         'id'    => 'settings',
@@ -147,7 +279,7 @@ $DOC_NAV = [
     [
         'id'       => 'automations',
         'label'    => 'اتوماسیون (فرآیندساز)',
-        'children' => ['automations', 'commerce-webhooks', 'module-webhooks'],
+        'children' => ['automations', 'commerce-webhooks', 'module-webhooks', 'store-webhooks'],
     ],
 ];
 

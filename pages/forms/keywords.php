@@ -1,6 +1,14 @@
 <section id="placeholder-overview">
-    <h2>۱. Placeholder های API Template</h2>
-    <p>در هنگام ساخت آدرس‌های API می‌توانید از متغیرها و Placeholder های زیر استفاده کنید. این مقادیر در زمان اجرا به صورت خودکار جایگزین می‌شوند.</p>
+    <h2>کلمات کلیدی (Placeholder) در آدرس‌ها</h2>
+    <p>
+        این صفحه مربوط به <strong>ساخت فرم در فرم‌ساز نیست</strong>.
+        وقتی در تایل یا قالب آدرس اینترنتی می‌سازید، می‌توانید به‌جای عدد ثابت از این متغیرها استفاده کنید تا هنگام اجرا با موبایل کاربر، تاریخ و … جایگزین شوند.
+    </p>
+    <p>
+        برای طراحی فیلدهای فرم به
+        <a href="<?php echo doc_url('create-form'); ?>">راهنمای فرم‌ساز</a>
+        بروید.
+    </p>
 </section>
 
 <section id="user-info">
@@ -21,14 +29,21 @@
 
 <section id="profile-info">
     <h2>۳. اطلاعات پروفایل</h2>
-    <p>برای دریافت اطلاعات پروفایل کاربر:</p>
+    <p>برای استفاده از اطلاعات پروفایل کاربر جاری:</p>
     <ul>
         <li>نام کاربر: <code>{fname}</code></li>
         <li>نام خانوادگی: <code>{lname}</code></li>
         <li>نام فایل تصویر پروفایل: <code>{profilepic}</code></li>
+        <li>کد ملی: <code>{nationalcode}</code></li>
+        <li>تاریخ تولد میلادی: <code>{birthdate}</code> با فرمت <code>yyyy-MM-dd</code></li>
+        <li>تاریخ تولد شمسی: <code>{birthdatejalali}</code> با فرمت <code>yyyy/MM/dd</code></li>
+        <li>کد پستی: <code>{postalcode}</code></li>
     </ul>
+    <p>تاریخ تولد در پایگاه داده به‌صورت میلادی نگهداری می‌شود و مقدار شمسی هنگام جایگزینی کلمه کلیدی محاسبه می‌شود.</p>
     <p>مثال:</p>
-    <pre>https://api.example.com/profile?firstName={fname}&lastName={lname}</pre>
+    <pre>https://api.example.com/profile?mobile={mobile}&nationalCode={nationalcode}&birthDate={birthdate}&postalCode={postalcode}</pre>
+    <p>نمونه خروجی:</p>
+    <pre>https://api.example.com/profile?mobile=09121234567&nationalCode=0012345678&birthDate=1985-03-21&postalCode=1234567890</pre>
 </section>
 
 <section id="date-persian">
@@ -157,9 +172,14 @@
 
 <section id="reference-data">
     <h2>۱۰. داده‌های Reference</h2>
-    <p>برای استفاده از داده‌های رفرنس شده:</p>
+    <p>
+        برای استفاده از داده‌های رفرنس‌شده (نقشه‌ای که خودتان روی تایل تعریف می‌کنید).
+        آموزش گام‌به‌گام:
+        <a href="<?php echo doc_url('tiles-ref'); ?>">پارامترهای پویا (ref_)</a>
+        و فایل <code>REF_PARAMETERS_GUIDE.md</code>.
+    </p>
     <ul>
-        <li>ساختار کلی: <code>{ref_dr_XYZ}</code></li>
+        <li>ساختار کلی: <code>{ref_نام‌نقشه_ویژگی}</code> مثلاً <code>{ref_dr_XYZ}</code></li>
     </ul>
     <p>مثال:</p>
     <pre>https://api.example.com/data/{ref_dr_1001}/details</pre>
@@ -188,6 +208,9 @@
     
     <h3>مثال ۳: جستجوی پیشرفته</h3>
     <pre>https://api.example.com/search?keyword={keyword}&date={currentDate}&device={deviceid}</pre>
+
+    <h3>مثال ۴: ارسال مشخصات پروفایل به سرویس خارجی</h3>
+    <pre>https://api.example.com/register?mobile={mobile}&nationalCode={nationalcode}&birthDate={birthdate}&birthDateJalali={birthdatejalali}&postalCode={postalcode}</pre>
 </section>
 
 <section id="notes">

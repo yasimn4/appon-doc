@@ -1,187 +1,58 @@
 <section id="create-form">
-  <h2>فرم‌ساز (FormMaker)</h2>
+  <h2>شروع کار با فرم‌ساز</h2>
   <p>
-    <strong>فرم‌ساز</strong> یکی از قدرتمندترین بخش‌های اپان است. با استفاده از آن می‌توانید انواع فرم‌ها (مثل فرم ثبت‌نام، نظرسنجی، ثبت سفارش، دریافت مدارک و...) را بدون نیاز به برنامه‌نویسی بسازید.
+    با <strong>فرم‌ساز</strong> بدون برنامه‌نویسی فرم می‌سازید: ثبت‌نام، نظرسنجی، سفارش، گزارش میدانی، دریافت مدارک و خیلی چیزهای دیگر.
+    کاربر فرم را در اپ یا نسخه وب پر می‌کند؛ شما پاسخ‌ها را در پنل می‌بینید و در صورت نیاز بعد از ثبت، پیامک، اعلان یا یک فرآیند خودکار راه می‌اندازید.
   </p>
 
-  <h3>راهنمای گام‌به‌گام ساخت یک فرم</h3>
-  <ol>
-    <li>از منوی کناری پنل مدیریت، به بخش <strong>فرم‌ساز (FormMaker)</strong> بروید.</li>
-    <li>روی دکمه <strong>فرم جدید</strong> کلیک کنید.</li>
-    <li>یک <strong>عنوان</strong> برای فرم خود بنویسید (مثلاً "فرم ثبت‌نام در همایش").</li>
-    <li>در صفحه طراحی فرم، می‌توانید از منوی سمت راست، المان‌های مختلف (مثل متن کوتاه، لیست کشویی، آپلود فایل، تاریخ و...) را با کشیدن و رها کردن (Drag & Drop) به داخل فرم بیاورید.</li>
-    <li>با کلیک روی هر المان در داخل فرم، تنظیمات آن در سمت چپ باز می‌شود. می‌توانید عنوان آن (مثلاً "نام و نام خانوادگی") را تغییر دهید و مشخص کنید که پر کردن آن اجباری است یا خیر.</li>
-    <li>پس از تکمیل طراحی، روی دکمه <strong>ذخیره</strong> کلیک کنید.</li>
+  <div class="doc-box">
+    <p><strong>سه صفحهٔ مرتبط در پنل را قاطی نکنید:</strong></p>
+    <ul>
+      <li><strong>فرم‌ساز (FormMaker):</strong> طراحی خود فرم (فیلدها، قوانین، رویدادها).</li>
+      <li><strong>لیست فرم‌ها (Forms):</strong> دیدن و ویرایش پاسخ‌هایی که کاربران فرستاده‌اند.</li>
+      <li><strong>فرم کوئری (FormQuery):</strong> گزارش و فیلتر پیشرفته روی همان پاسخ‌ها.</li>
+    </ul>
+  </div>
+
+  <h3>فهرست همین راهنما</h3>
+  <ol class="doc-toc">
+    <li><a href="<?php echo doc_url('create-form'); ?>">شروع: ساخت اولین فرم</a> (همین صفحه)</li>
+    <li><a href="<?php echo doc_url('form-settings'); ?>">تنظیمات کل فرم</a> — هر گزینه بالای صفحه طراحی</li>
+    <li><a href="<?php echo doc_url('form-fields'); ?>">انواع فیلد</a> — جعبه ابزار</li>
+    <li><a href="<?php echo doc_url('form-rules'); ?>">اعتبارسنجی، نمایش شرطی و فرمول</a></li>
+    <li><a href="<?php echo doc_url('form-structure'); ?>">فرم چندصفحه‌ای، تکرارشونده و پیش‌نویس</a></li>
+    <li><a href="<?php echo doc_url('form-specialty'); ?>">موقعیت، نقشه، صدا و امضا</a></li>
+    <li><a href="<?php echo doc_url('form-publish'); ?>">نمایش در اپ و مشاهده پاسخ‌ها</a></li>
+    <li><a href="<?php echo doc_url('form-events'); ?>">رویدادها و اتصال به فرآیندساز</a> — ورودی و خروجی وب‌هوک</li>
+    <li><a href="<?php echo doc_url('form-examples'); ?>">نمونه‌های آماده</a></li>
+    <li><a href="<?php echo doc_url('form-api'); ?>">API (فقط برای برنامه‌نویس)</a></li>
   </ol>
 
-  <h3>چگونه فرم را به کاربران نمایش دهم؟</h3>
-  <p>بعد از ساخت فرم، باید آن را در اپلیکیشن قرار دهید تا کاربران بتوانند آن را ببینند:</p>
+  <h3>راهنمای گام‌به‌گام: ساخت اولین فرم</h3>
   <ol>
-    <li>به بخش <strong>مدیریت تایل‌ها (Tiles)</strong> بروید.</li>
-    <li>یک تایل جدید بسازید.</li>
-    <li>در بخش "نوع رویداد"، گزینه <strong>فرم (Form)</strong> را انتخاب کنید.</li>
-    <li>از لیستی که باز می‌شود، فرمی که ساخته‌اید را انتخاب کنید و تایل را ذخیره کنید.</li>
+    <li>در پنل مدیریت، از منوی کناری وارد <strong>فرم‌ساز (FormMaker)</strong> شوید.</li>
+    <li>سه تب می‌بینید: <strong>نمایش اطلاعات</strong> (لیست فرم‌های قبلی)، <strong>رویدادها</strong>، و <strong>ایجاد فرم</strong>.</li>
+    <li>روی تب <strong>ایجاد فرم</strong> کلیک کنید. صفحه طراحی باز می‌شود.</li>
+    <li>بالای پیش‌نمایش، در کادر <strong>نام فرم</strong> یک عنوان واضح بنویسید؛ مثلاً «فرم ثبت‌نام در همایش».</li>
+    <li>سمت راست، <strong>جعبه ابزار</strong> است. هر فیلد (متن، لیست، فایل، تاریخ و …) را با کشیدن و رها کردن روی ناحیهٔ وسط بیندازید.</li>
+    <li>روی هر فیلد، کادر عنوان را عوض کنید؛ مثلاً به‌جای نام پیش‌فرض بنویسید «نام و نام خانوادگی».</li>
+    <li>برای دیدن تنظیمات بیشتر همان فیلد، روی فلش کوچک کنارش کلیک کنید تا بخش خصوصیات باز شود. آنجا می‌توانید فیلد را اجباری کنید.</li>
+    <li>وقتی طراحی تمام شد، پایین صفحه روی <strong>ذخیره</strong> کلیک کنید. بعد از ذخیره، فرم در تب «نمایش اطلاعات» با یک <strong>شناسه</strong> عددی دیده می‌شود. این شناسه را یادداشت کنید؛ در فرآیندساز به آن نیاز پیدا می‌کنید.</li>
   </ol>
 
-  <h3>مشاهده اطلاعات ثبت شده در فرم‌ها</h3>
-  <p>وقتی کاربران فرم‌ها را پر می‌کنند، اطلاعات آن‌ها کجا می‌رود؟</p>
-  <ol>
-    <li>به بخش <strong>لیست فرم‌ها (Forms)</strong> بروید.</li>
-    <li>در مقابل نام فرم مورد نظر، روی دکمه <strong>مشاهده اطلاعات</strong> (یا آیکون چشم) کلیک کنید.</li>
-    <li>در این صفحه می‌توانید تمام فرم‌های پر شده توسط کاربران را ببینید، جستجو کنید و یا از آن‌ها خروجی اکسل بگیرید.</li>
-  </ol>
+  <div class="doc-box warn">
+    <p>
+      اگر می‌خواهید نمایش شرطی یا فرمول بین فیلدها بگذارید، <strong>یک‌بار ذخیره کنید و دوباره همان فرم را با «ویرایش» باز کنید</strong>.
+      سیستم بعد از ذخیره به هر فیلد یک شماره می‌دهد؛ شرط‌ها با همان شماره کار می‌کنند.
+    </p>
+  </div>
 
-  <hr>
-
-  <h2>بخش پیشرفته: دریافت و ارسال اطلاعات با API</h2>
-  <p>
-    <em>توجه: این بخش برای برنامه‌نویسان و کسانی است که می‌خواهند فرم‌های اپان را به نرم‌افزارها یا سایت‌های دیگر متصل کنند.</em>
-  </p>
-
-  <section id="form-structure">
-    <h3>۱. دریافت ساختار فرم</h3>
-    <p>برای دریافت اطلاعات فیلدهای یک فرم، یک درخواست <strong>POST</strong> به آدرس زیر ارسال کنید:</p>
-    <code>https://appon.dnacomm.ir/api/FormElements</code>
-    <p>پارامتر مورد نیاز: <code>formId</code> (به صورت form-data)</p>
-  </section>
-
-  <section id="receive-data">
-    <h3>۲. دریافت اطلاعات ثبت‌شده در فرم</h3>
-    <p>برای دریافت داده‌های پر شده، یک درخواست <strong>GET</strong> به آدرس زیر ارسال کنید:</p>
-    <code>https://appon.dnacomm.ir/api/formData?formid={شناسه_فرم}</code>
-    <p>پارامترها:</p>
-    <ul>
-        <li><code>formid</code> : شناسه فرم</li>
-        <li><code>withdata=true</code> : دریافت مقدار واقعی فیلد (متن)</li>
-        <li><code>withdata=false</code> : دریافت ID آیتم‌ها (برای لیست‌های کشویی)</li>
-    </ul>
-  </section>
-
-  <section id="send-data">
-    <h3>۳. ارسال داده به فرم (ثبت فرم از طریق API)</h3>
-    <p>برای ثبت یک فرم از بیرون اپان، یک درخواست <strong>POST</strong> به آدرس زیر ارسال کنید:</p>
-    <code>https://appon.dnacomm.ir/api/SaveFormData</code>
-    <p>پارامترهای مورد نیاز (به صورت form-data):</p>
-    <ul>
-        <li><code>formId</code>: شناسه فرم</li>
-        <li><code>appId</code>: شناسه اپلیکیشن (مثلاً 123)</li>
-        <li><code>[شناسه المان]</code>: برای هر فیلد، شناسه المان آن را به عنوان کلید و مقدار مورد نظر را به عنوان value ارسال کنید.</li>
-    </ul>
-  </section>
-
-  <section id="dynamic-query">
-    <h3>۴. فیلتر پیشرفته با Query داینامیک</h3>
-    <p>در این سیستم امکان فیلتر داده‌ها با استفاده از شرط SQL در پارامتر <code>condition</code> وجود دارد.</p>
-
-    <h4>جداول اصلی سیستم</h4>
-    <ul>
-        <li><strong>Tbl_FieldValueGroups (Alias: T1):</strong> نگهداری رکوردهای اصلی فرم (<code>Id</code>، <code>valuegrp_AppuserId</code>، <code>valuegrp_FormId</code>، <code>CreateDate</code>)</li>
-        <li><strong>Tbl_FormFieldValues:</strong> نگهداری مقادیر فیلدهای هر رکورد (<code>fildvalue_GroupId</code>، <code>fildvalue_ElementId</code>، <code>fildvalue_Value</code>)</li>
-    </ul>
-
-    <h4>✅ الگوی استاندارد فیلتر در سیستم</h4>
-<pre>
-(
- T1.Id in (select Id from Tbl_FieldValueGroups where valuegrp_AppuserId = USER_ID)
- and T1.CreateDate >= ''YYYY-MM-DD''
- and T1.Id in (
-        select fildvalue_GroupId
-        from Tbl_FormFieldValues
-        where fildvalue_ElementId = FIELD_ID
-        and شرط مقدار
- )
-)
-</pre>
-
-    <h4>فیلتر بر اساس کاربر</h4>
-<pre>
-T1.Id in (
-   select Id
-   from Tbl_FieldValueGroups
-   where valuegrp_AppuserId = 92597
-)
-</pre>
-
-    <h4>فیلتر بر اساس تاریخ</h4>
-<pre>
-T1.CreateDate >= ''2026-05-09''
-</pre>
-    <p><strong>نکته:</strong> در API باید از دو کوتیشن استفاده شود.</p>
-
-    <h4>فیلتر رکوردهایی که یک فیلد مقدار دارد</h4>
-<pre>
-T1.Id in (
-    select fildvalue_GroupId
-    from Tbl_FormFieldValues
-    where
-        fildvalue_ElementId = 30275
-        and fildvalue_Value is not null
-        and LEN(fildvalue_Value) > 0
-)
-</pre>
-
-    <h4>فیلتر رکوردهایی که یک فیلد مقدار ندارد (NULL یا خالی)</h4>
-<pre>
-T1.Id not in (
-    select fildvalue_GroupId
-    from Tbl_FormFieldValues
-    where
-        fildvalue_ElementId = 30275
-        and fildvalue_Value is not null
-        and LEN(fildvalue_Value) > 0
-)
-</pre>
-
-    <h4>فیلتر بر اساس مقدار خاص</h4>
-<pre>
-T1.Id in (
-    select fildvalue_GroupId
-    from Tbl_FormFieldValues
-    where
-        fildvalue_ElementId = 30275
-        and fildvalue_Value = '123'
-)
-</pre>
-
-    <h4>فیلتر چند فیلد همزمان</h4>
-<pre>
-T1.Id in (
-   select fildvalue_GroupId
-   from Tbl_FormFieldValues
-   where fildvalue_ElementId = 30275
-   and LEN(fildvalue_Value) > 0
-)
-and
-T1.Id in (
-   select fildvalue_GroupId
-   from Tbl_FormFieldValues
-   where fildvalue_ElementId = 30280
-   and fildvalue_Value = '1'
-)
-</pre>
-
-    <h4>نمونه URL کامل</h4>
-<pre>
-https://appon.dnacomm.ir/api/formData?formid=16025&withdata=true&condition=(
-T1.Id in (select Id from Tbl_FieldValueGroups where valuegrp_AppuserId = 92597)
-and T1.CreateDate >= ''2026-05-09''
-and T1.Id in (
-select fildvalue_GroupId
-from Tbl_FormFieldValues
-where fildvalue_ElementId = 30275
-and LEN(fildvalue_Value) > 0
-))
-</pre>
-  </section>
-
-  <section id="important-notes">
-    <h3>۵. نکات مهم و خطاهای رایج</h3>
-    <p><strong>❌ استفاده مستقیم از T2 در شرط:</strong></p>
-<pre>T2.fildvalue_ElementId = 30275</pre>
-    <p>این روش توصیه نمی‌شود زیرا باعث حذف داده‌های دیگر در Join می‌شود.</p>
-    <p><strong>❌ استفاده از کوتیشن تکی در تاریخ:</strong></p>
-<pre>'2026-05-09'</pre>
-    <p>در API باید به صورت زیر باشد:</p>
-<pre>''2026-05-09''</pre>
-  </section>
+  <h3>بعد از ذخیره چه کار کنم؟</h3>
+  <ul>
+    <li>برای اینکه کاربر فرم را در اپ ببیند: یک تایل از نوع <strong>فرم</strong> بسازید.
+      شرح کامل در <a href="<?php echo doc_url('form-publish'); ?>">نمایش در اپ</a>.</li>
+    <li>برای اینکه بعد از پر کردن فرم پیامک یا اعلان برود: از
+      <a href="<?php echo doc_url('form-events'); ?>">رویدادها و فرآیندساز</a> استفاده کنید.</li>
+    <li>برای دیدن پاسخ‌ها: وارد <strong>لیست فرم‌ها</strong> شوید.</li>
+  </ul>
 </section>
