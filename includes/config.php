@@ -31,6 +31,21 @@ $DOC_PAGES = [
         'title' => 'پارامترهای پویا (ref_)',
         'group' => 'tiles',
     ],
+    'popups-guide' => [
+        'file'  => 'pages/popups/guide.php',
+        'title' => 'شروع و ساخت پاپ‌آپ',
+        'group' => 'popups',
+    ],
+    'popups-settings' => [
+        'file'  => 'pages/popups/settings.php',
+        'title' => 'تنظیمات و سناریوهای نمایش',
+        'group' => 'popups',
+    ],
+    'popups-publish' => [
+        'file'  => 'pages/popups/publish.php',
+        'title' => 'انتشار، گزارش و رفع اشکال',
+        'group' => 'popups',
+    ],
     'create-form' => [
         'file'  => 'pages/forms/guide.php',
         'title' => 'شروع کار با فرم‌ساز',
@@ -223,6 +238,11 @@ $DOC_NAV = [
         'id'       => 'tiles',
         'label'    => 'مدیریت محتوا (تایل‌ها)',
         'children' => ['tiles', 'tiles-ref'],
+    ],
+    [
+        'id'       => 'popups',
+        'label'    => 'پاپ‌آپ‌ها (تبلیغات و اطلاع‌رسانی)',
+        'children' => ['popups-guide', 'popups-settings', 'popups-publish'],
     ],
     [
         'id'       => 'forms',
