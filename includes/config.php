@@ -26,6 +26,11 @@ $DOC_PAGES = [
         'title' => 'مدیریت محتوا (تایل‌ها)',
         'group' => 'tiles',
     ],
+    'tiles-webview-links' => [
+        'file'  => 'pages/tiles/webview-links.php',
+        'title' => 'لینک‌های تعاملی وب‌ویو',
+        'group' => 'tiles',
+    ],
     'tiles-ref' => [
         'file'  => 'pages/tiles/ref-parameters.php',
         'title' => 'پارامترهای پویا (ref_)',
@@ -237,7 +242,7 @@ $DOC_NAV = [
     [
         'id'       => 'tiles',
         'label'    => 'مدیریت محتوا (تایل‌ها)',
-        'children' => ['tiles', 'tiles-ref'],
+        'children' => ['tiles', 'tiles-ref', 'tiles-webview-links'],
     ],
     [
         'id'       => 'popups',
